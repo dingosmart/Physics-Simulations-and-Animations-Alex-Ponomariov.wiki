@@ -1,3 +1,11 @@
+Simulation of the regulator.
+1. Setting
+Conditions: We have water temperature control system at the outlet of the cooling system using the PI controller, the control valve providing mixing of cold water with a temperature deviation from setpoint. The controller parameters to choose their own. Cold water temperature from 10º to 30º. Temperature after the system is growing at 10º. Behind it is embedded input for cold water with a controllable valve.
+Objective: Manage automatically the cold water supply valve, change the values ​​of the cold water temperature. Show the status of the control valve and the temperature before and after the real-time blending (1 second interval).
+
+
+The problem is solved from the equations of volumes and in view of Ohm's law for the hydraulics.
+
 Моделирование работы регулятора.
 1. Задание
 Условия: Имеем систему управления температурой воды на выходе охлаждающей системы с помощью ПИ регулятора, управляющего клапаном, обеспечивающим подмешивание холодной воды при отклонении температуры от заданного значения. Параметры регулятора подобрать самостоятельно. Температура холодной воды от 10º  до 30º. Температура после прохождения системы растет на 10º. За ней  врезан вход для холодной воды с управляемым клапаном.
@@ -10,7 +18,7 @@
 [Example #1](Physics-Simulations-and-Animations-Alex-Ponomariov-/Example №1 PI controller.rar)
 Математическая модель : 
 [мат модель](Physics-Simulations-and-Animations-Alex-Ponomariov-/Pi controller.xlsx)
-Собственно программа: [Программа](Physics-Simulations-and-Animations-Alex-Ponomariov-/PI_controller_№1.exe)
+
 
 Объект написанной на основе математической модели
 `
