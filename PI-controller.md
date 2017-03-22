@@ -6,7 +6,9 @@
 
 Задача решается из составления уравнения объемов и с учетом закона Ома для гидравлики.
 
-Полностью решение содержится в файле [Example #1](Physics-Simulations-and-Animations-Alex-Ponomariov-/Example №1 PI controller.rar)
-Математическая модель : [мат модель](Physics-Simulations-and-Animations-Alex-Ponomariov-/Pi controller.xlsx)
+Полностью решение содержится в файле 
+[Example #1](Physics-Simulations-and-Animations-Alex-Ponomariov-/Example №1 PI controller.rar)
+Математическая модель : 
+[мат модель](Physics-Simulations-and-Animations-Alex-Ponomariov-/Pi controller.xlsx)
 Собственно программа: [Программа](Physics-Simulations-and-Animations-Alex-Ponomariov-/PI_controller_№1.exe)
 
