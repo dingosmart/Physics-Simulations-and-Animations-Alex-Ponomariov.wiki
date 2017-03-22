@@ -18,7 +18,6 @@
     /// <summary>
     ///  Температура на выходе, 
     /// </summary>
-
     class Teplo
     {
         public Teplo(double X_in)
