@@ -13,11 +13,14 @@
 Собственно программа: [Программа](Physics-Simulations-and-Animations-Alex-Ponomariov-/PI_controller_№1.exe)
 
 Объект написанной на основе математической модели
-`    namespace WindowsFormsApp3
+`namespace WindowsFormsApp3
 {
     /// <summary>
     ///  Температура на выходе, 
     /// </summary>
+
+
+
     class Teplo
     {
         public Teplo(double X_in)
@@ -30,6 +33,7 @@
             F2 = 0;
             Fc = 0.04;
         }
+
         public double T_out {set; get;}
         public double T_hot { set; get; }
         public double T_In { set; get; }
@@ -45,7 +49,7 @@
             T_In = 0;
             Fz = 0;
             F2 = 0;
-      
+            
 
 
         }
@@ -137,5 +141,4 @@
 
     }
 }
-         `
-
+`
