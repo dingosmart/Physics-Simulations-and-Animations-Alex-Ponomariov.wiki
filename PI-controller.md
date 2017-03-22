@@ -13,7 +13,8 @@
 Собственно программа: [Программа](Physics-Simulations-and-Animations-Alex-Ponomariov-/PI_controller_№1.exe)
 
 Объект написанной на основе математической модели
-`namespace WindowsFormsApp3
+`
+namespace WindowsFormsApp
 {
     /// <summary>
     ///  Температура на выходе, 
